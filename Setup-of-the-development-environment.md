@@ -1,8 +1,6 @@
-# Setup of the development environment (work in progress)
-
 In order to be able to contribute to InstallFreak, you first need to set up your computer for the development of the program. This is a guide on how to set up the InstallFreak dev environment.
 
-## Prerequisites
+# Prerequisites
 
 | Category | Minimum | Recommended | Used by Nicolas¹ |
 | -------- | ------- | ----------- | --------------- |
@@ -18,7 +16,31 @@ In order to be able to contribute to InstallFreak, you first need to set up your
 
 ⁴ The required space depends on the application you want to test InstallFreak with.
 
-## Trademarks mentioned on this page
+# Downloading software
+
+- If you haven't already done so, get [Git](https://git-scm.com/) and install it.
+- Get [Visual Studio Code](https://code.visualstudio.com/) and install it.
+- Get the latest version of [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/8.0)² and install it.
+
+# Actually preparing the dev environment
+
+- Open the terminal and navigate to the directory you want to store the code in.
+- Type in `git clone https://github.com/Tech-FZ/InstallFreak.git`. Please note that you should fork it and paste in the link to your fork instead.
+- Open it with Visual Studio Code.
+- Download the [C# Dev Kit](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) extension.
+- Download the [Avalonia Extension](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.vscode-avalonia).
+- Recommended: Read the source code and understand its purpose. If your antivirus interferes, you want to make sure you can trust it.
+- Compile and test the program to see if it works.⁵
+
+² This is the currently preferred version of .NET for InstallFreak. Subject to change as Microsoft develops it further.
+
+⁵ Your antivirus may interfere in some way. This is why the recommendation to read and understand the source code exists.
+
+# What you might want to do
+
+You can finally do it! Please look up some issues (or create one if you have something to add) and get to work on your fork. Then start a pull request.
+
+# Trademarks mentioned on this page
 
 - Windows, Visual Studio Code and .NET are (registered) trademarks of Microsoft Corporation.
 - Intel Core is a (registered) trademark of Intel Corporation.
